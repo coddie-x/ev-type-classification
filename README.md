@@ -1,7 +1,5 @@
 # Predicting Electric Vehicle Type in Washington State: Logistic Regression vs. Naive Bayes
 
-**Coddie Curry** · Course project, Florida Atlantic University
-
 ![Excel](https://img.shields.io/badge/Excel-Analytic%20Solver-217346) ![Python](https://img.shields.io/badge/Python-scikit--learn-blue) ![Data](https://img.shields.io/badge/Data-data.gov-lightgrey)
 
 ---
